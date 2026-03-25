@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Data and Outputs
+L3A_*/
+*/ProcessedOutputs*/
+**/*.tif
+**/*.png
+**/*.jpg
+**/*.qgz
+**/*.xml
+남한산성/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Settings
+kompsat_settings.ini
+run_gui.log
